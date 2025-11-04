@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Diet Calculator - Result</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <h1>Your Fitness Plan</h1>
+    <div id="result">
+        <!-- Results will be dynamically inserted here -->
+    </div>
+    <a href="input.html">Back to Input</a>
+    <script src="updated_script.js"></script>
+</body>
+</html>

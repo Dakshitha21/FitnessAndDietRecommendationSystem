@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Diet Calculator - Videos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+            font-size: 2.5rem;
+            font-weight: 700;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+        }
+
+        .video-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .video-item {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 100%;
+            max-width: 900px;
+            transition: transform 0.3s ease;
+        }
+
+        .video-item:hover {
+            transform: scale(1.02);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .video-description {
+            padding: 1.5rem;
+            background-color: #f8f9fa;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Your Fitness Plan</h1>
+        <div class="video-container">
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/Ev4X3vy4pw0?si=VxSmqgWviODKZYDL" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-description">
+                    <h2>Nutrition Foundations for Effective Weight Loss</h2>
+                    <p>Embark on a transformative journey to understand the core principles of nutrition that drive successful weight loss. This comprehensive guide breaks down the essential elements of a balanced diet, exploring how macronutrients, portion control, and meal timing can dramatically impact your fitness goals. Learn how to create sustainable eating habits that not only help you shed pounds but also improve overall health and energy levels.</p>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/9-DlYB4vO4U?si=oi_fexwzPyEYrCrJ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-description">
+                    <h2>High-Intensity Interval Training for Maximum Fat Burn</h2>
+                    <p>Discover the power of High-Intensity Interval Training (HIIT) and its incredible potential for accelerating fat loss and improving cardiovascular fitness. This video provides a detailed exploration of HIIT techniques, demonstrating how short, intense bursts of exercise can boost metabolism, increase muscle definition, and help you achieve your weight loss objectives more efficiently than traditional steady-state cardio. Learn proper form, progression strategies, and how to integrate HIIT into your existing fitness routine.</p>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/Ymo_J_3jNXw?si=7EFKAyjO0VoCorqp" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-description">
+                    <h2>Mental Strategies for Sustainable Weight Loss</h2>
+                    <p>Unlock the psychological aspects of weight loss and learn how mindset can be your most powerful tool in achieving lasting results. This insightful video delves into the mental challenges of fitness journeys, offering practical strategies for overcoming psychological barriers, developing intrinsic motivation, and creating long-term lifestyle changes. Explore techniques for goal setting, maintaining consistency, managing stress, and cultivating a positive relationship with nutrition and exercise.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
